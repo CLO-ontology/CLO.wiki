@@ -4,7 +4,12 @@ The Cell Line Ontology (CLO) is a community-driven ontology that is developed to
 
 The CLO development has becoming a community effort with international collaborations. Our development consortium includes experts from all over the world: the USA, Europe, and Japan.
 
- 
+**Introduction:**
+
+Thousands of cell lines have been artificially developed and used for different applications. Information about cell lines is typically stored in public repositories and indexed catalogs. Most cell lines are commercially available. Some cell lines are only transferred between academic laboratories. Information about cell lines has not been well standardized and machine-readable to date. Integration of data from multiple sources is a challenge, confounded by lack of consistent naming conventions, contamination of cell lines, and provision of the same cell lines by multiple commercial sources but with different biological attributes.
+
+CLO is developed to standardize cell line terminologies and support cell line data integration and analysis.  
+
 
 **Citation:**
 
