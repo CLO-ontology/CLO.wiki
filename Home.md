@@ -11,4 +11,5 @@ Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer TC, Pan
 
 Sarntivijai S, Xiang Z, Meehan TF, Diehl AD,Vempati U, Schurer S, Pang C, Malone J, Parkinson H, Athey BD, He Y. Cell Line Ontology: Redesigning Cell Line Knowledgebase to Aid Integrative Translational Informatics. International Conference on Biomedical Ontologies (ICBO), University at Buffalo, NY, July 26-30, 2011. Full length paper. Pages 25 - 32.
 
- 
+ **CLO design pattern**
+![CLO design pattern](http://www.jbiomedsem.com/content/figures/2041-1480-5-37-2.jpg)
